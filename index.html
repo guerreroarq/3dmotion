@@ -1,0 +1,244 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Portfolio 2027 · Daniel Guerrero</title><style>
+*{box-sizing:border-box}body{background:#141617;color:#e9e8df;margin:0;font:15px Arial,sans-serif}main,header,footer{width:min(90%,1240px);margin:auto}header,footer,.cap,.name,nav{display:flex;align-items:baseline;justify-content:space-between;gap:12px}header{padding:24px 0;border-bottom:1px solid #414543}strong,h1,h2{font-family:'Arial Black',Arial,sans-serif;font-weight:900;letter-spacing:-.045em}strong,h1{display:inline-block;transform:scaleX(1.1);transform-origin:left}h1{font-size:clamp(28px,3vw,42px);margin:0}h2{font-size:20px;margin:0}i{color:#cbd991;font-style:normal}small,.name,button,.intro p,footer{font:11px/1.5 'IBM Plex Mono',monospace}small,.intro p,footer{color:#b4b7ad}.intro{padding:clamp(38px,5vw,72px) 0 22px}.intro p{letter-spacing:.12em}nav{justify-content:flex-start;flex-wrap:wrap;gap:6px;padding-bottom:26px}button{cursor:pointer;color:#c9ccc1;background:transparent;border:1px solid #494d49;padding:5px 12px;border-radius:2px}button[aria-pressed=true]{color:#171916;background:#ccd69f;border-color:#ccd69f}.modules{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 24px}section{border-top:1px solid #62665f;padding-top:14px;min-width:0}.cap{margin-bottom:15px;flex-wrap:wrap}.samples{display:grid;grid-template-columns:repeat(var(--count),minmax(0,1fr));gap:8px}a{color:inherit;text-decoration:none}.frame{display:block;position:relative;aspect-ratio:4/3;overflow:hidden;background:#222}.frame>*{position:absolute;width:100%;height:100%;object-fit:cover}.frame video{opacity:0}.frame video.playing{opacity:1}.name{padding-top:9px;align-items:flex-start}a:hover .name,a:focus-visible .name{color:#d6e59c}footer{padding:20px 0;border-top:1px solid #414543;margin-top:46px}section[hidden]{display:none}@media(max-width:800px){.modules{grid-template-columns:1fr}.cap{margin-bottom:12px}}@media(max-width:440px){.samples{gap:5px}.name{font-size:10px}.cap small{font-size:10px}}
+.frame{aspect-ratio:4/3}.frame video{opacity:1}.viewer{position:relative}.slide{display:block}.slide[hidden]{display:none}.name{min-height:36px;padding-right:108px}.step{position:absolute;right:0;bottom:0;display:flex;align-items:center;gap:8px}.step button{padding:3px 8px}.step small{white-space:nowrap}@media(min-width:651px){.modules{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(min-width:1024px){.modules{grid-template-columns:repeat(4,minmax(0,1fr))}}.cap a:hover,.cap a:focus-visible{text-decoration:underline}.step{bottom:auto;top:0;position:static;justify-content:flex-end}.name{padding-right:0}.step button{min-height:28px}.playback{width:min(90%,1240px);margin:auto;text-align:right}.playback button{border:0}.cap{display:grid;align-content:start;row-gap:6px}.cap h2{line-height:1.2}.modules>section:not([hidden]){display:grid;grid-row:span 2;grid-template-rows:subgrid;row-gap:21px}.modules .cap{align-content:end;margin-bottom:0}.cap:not(:has(small))::after{content:"";height:16.5px}
+.slide.sec-preview .frame video{transform:scale(1.04);transform-origin:center}
+header .portfolio-nav{display:flex;align-items:center;gap:clamp(12px,2vw,28px);margin-left:auto;font:11px/1.5 'IBM Plex Mono',monospace}header .portfolio-nav a{color:inherit;text-decoration:none;white-space:nowrap}header .portfolio-nav a:hover,header .portfolio-nav a:focus-visible{text-decoration:underline;text-underline-offset:4px}header .home-link{color:inherit;text-decoration:none}header .portfolio-nav{padding:0;margin-block:0}
+/* Copyright 2018 The Manrope Project Authors (https://github.com/googlefonts/manrope)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+Copyright © 2017 IBM Corp. with Reserved Font Name "Plex"
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+
+This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+ */
+@font-face{font-family:'Manrope';font-style:normal;font-weight:800;font-display:swap;src:url(assets/fonts/a8291b05b2.woff) format('woff')}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/6a3412f058.woff) format('woff')}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:700;font-display:swap;src:url(assets/fonts/e4d9444d12.woff) format('woff')}
+
+body,body .portfolio-nav,body button,footer,small,.label,.name,.intro p,.viewer-tools,.project-year{font-family:'IBM Plex Mono',monospace}
+body header strong,body .site-header__logo,body main :is(h1,h2,h3),body main .client-title{font-family:Manrope,sans-serif;font-weight:800;transform:none}
+</style><header><strong><a class="home-link" href="index.html">Daniel Guerrero<i>↗</i></a></strong><nav class="portfolio-nav" aria-label="Navegación principal"><a href="sobre-mi.html">Sobre mí</a><a href="contacto.html">Contacto</a></nav></header><div class="playback"><button id="motion">Pausar videos</button></div><main><div class="intro"><h1>Portfolio 2027</h1><p>3D / MOTION / VFX / AI</p></div><nav aria-label="Filtrar por temática"><button aria-pressed="true">Todos</button><button aria-pressed="false">Motion branding</button><button aria-pressed="false">VFX</button><button aria-pressed="false">IA</button><button aria-pressed="false">3D</button><button aria-pressed="false">Video Clips</button><button aria-pressed="false">Visuales</button></nav><div class="modules"><section data-tags="Motion branding"><div class="cap"><h2><a href="identidades-en-movimiento.html">Identidad animada</a></h2><small>Motion branding</small></div><div class="viewer"><a class="slide" href="identidades-en-movimiento.html"><span class="frame"><video muted playsinline preload="none" poster="assets/posters/index-f7f58ed742.webp" data-src="assets/previews/index-419a1f309a.mp4"></video></span><span class="name">Finnis · Petra</span></a><a class="slide" href="identidades-en-movimiento.html" hidden><span class="frame"><video muted playsinline preload="none" poster="assets/posters/index-36d41d2651.webp" data-src="assets/previews/index-d32a9e8034.mp4"></video></span><span class="name">Agencia Pineal</span></a><a class="slide" href="identidades-en-movimiento.html" hidden><span class="frame"><video muted playsinline preload="none" poster="assets/posters/index-d71831fb3c.webp" data-src="assets/previews/index-54f6bb5030.mp4"></video></span><span class="name">IIC · Luca Prodan</span></a><a class="slide" href="identidades-en-movimiento.html" hidden><span class="frame"><video muted playsinline preload="none" poster="assets/posters/index-fe84943d25.webp" data-src="assets/previews/index-b8d1a6bffe.mp4"></video></span><span class="name">Finnis · El Lunch Ejecutivo</span></a><a class="slide" href="identidades-en-movimiento.html" hidden><span class="frame"><video muted playsinline preload="none" poster="assets/posters/index-41d492ab1e.webp" data-src="assets/previews/index-72f0916769.mp4"></video></span><span class="name">IIC · Ítalo Disco</span></a><div class="step"><button aria-label="Pieza anterior">←</button><small>1 / 5</small><button aria-label="Pieza siguiente">→</button></div></div></section><section data-tags="VFX"><div class="cap"><h2><a href="efectos-visuales.html">Efectos visuales</a></h2><small>VFX</small></div><div class="viewer"><a class="slide" href="efectos-visuales.html"><span class="frame"><video muted playsinline preload="none" poster="assets/posters/index-dd5fdc5b30.webp" data-src="assets/previews/index-905e154cb7.mp4"></video></span><span class="name">Curiosa ↗</span></a><a class="slide sec-preview" href="efectos-visuales.html" hidden><span class="frame"><video muted playsinline preload="none" poster="assets/posters/index-97e5bc9b83.webp" data-src="assets/previews/index-18b6db8d47.mp4"></video></span><span class="name">Sol en Cáncer ↗</span></a><div class="step"><button aria-label="Pieza anterior">←</button><small>1 / 2</small><button aria-label="Pieza siguiente">→</button></div></div></section><section data-tags="IA · 3D"><div class="cap"><h2>Exploraciones con IA</h2><small>IA · 3D</small></div><div class="viewer"><a class="slide" href="ai.html"><span class="frame"><video muted playsinline preload="none" poster="assets/posters/index-29911acc7a.webp" data-src="assets/previews/index-5dbe1eda30.mp4"></video></span><span class="name">Secuencia urbana ↗</span></a><a class="slide" href="ai.html" hidden><span class="frame"><video style="object-position:center top" muted playsinline preload="none" poster="assets/posters/index-874001612f.webp" data-src="assets/previews/index-11a5ce4580.mp4"></video></span><span class="name">Hombre de lata ↗</span></a><div class="step"><button aria-label="Pieza anterior">←</button><small>1 / 2</small><button aria-label="Pieza siguiente">→</button></div></div></section><section data-tags="Videoarte"><div class="cap"><h2>Colaboraciones con artistas</h2><small>Videoarte</small></div><div class="viewer"><a class="slide" href="clc.html"><span class="frame"><video loop muted playsinline preload="none" poster="assets/posters/index-cc14de208d.webp" data-src="assets/previews/index-e46e275807.mp4"></video></span><span class="name">CLC · Versión completa ↗</span></a></div></section><section data-tags="3D · Video Clips"><div class="cap"><h2><a href="realizaciones-audiovisuales.html">Videoclip · GIFs</a></h2><small>3D · Videoarte</small></div><div class="viewer"><a class="slide" href="realizaciones-audiovisuales.html"><span class="frame"><video muted playsinline preload="none" poster="assets/posters/index-a9b2a89abf.webp" data-src="assets/previews/index-de195a9432.mp4"></video></span><span class="name">Fuego Pulsa · Colaboración ↗</span></a><a class="slide" href="realizaciones-audiovisuales.html" hidden><span class="frame"><video muted playsinline preload="none" poster="assets/posters/index-6c2271bd0f.webp" data-src="assets/previews/index-aecd2a1962.mp4"></video></span><span class="name">Neurosis · Daniel Guerrero ↗</span></a><div class="step"><button aria-label="Pieza anterior">←</button><small>1 / 2</small><button aria-label="Pieza siguiente">→</button></div></div></section><section data-tags="3D"><div class="cap"><h2>Arquitectura en 3D</h2><small>3D</small></div><div class="viewer"><a class="slide" href="archviz.html"><span class="frame"><img loading="lazy" alt="" src="assets/images/index-ca577b1e57.webp"></span><span class="name">Visualización arquitectónica · Tiny Dormis ↗</span></a><a class="slide" href="archviz.html" hidden><span class="frame"><img loading="lazy" alt="" src="assets/images/index-4569b5ed11.webp"></span><span class="name">Visualización arquitectónica · Casa Monse ↗</span></a><a class="slide" href="archviz.html" hidden><span class="frame"><img loading="lazy" alt="" src="assets/images/index-11d76b1e15.webp"></span><span class="name">Visualización arquitectónica · Casa Noe ↗</span></a><div class="step"><button aria-label="Pieza anterior">←</button><small>1 / 3</small><button aria-label="Pieza siguiente">→</button></div></div></section><section data-tags="3D"><div class="cap"><h2><a href="edificios.html">Edificios Animados</a></h2><small>3D</small></div><div class="viewer"><a class="slide" href="edificios.html"><span class="frame"><video loop muted playsinline preload="none" poster="assets/posters/index-5c18043a70.webp" data-src="assets/previews/index-b930aab205.mp4"></video></span><span class="name">Edificios · Cofiore ↗</span></a></div></section><section data-tags="Visuales"><div class="cap"><h2>Visuales</h2></div><div class="viewer"><a class="slide" href="visuales.html"><span class="frame"><video muted playsinline preload="none" poster="assets/posters/index-ee73dbe244.webp" data-src="assets/previews/index-6699a573ee.mp4"></video></span><span class="name">Geoext3 ↗</span></a><a class="slide" href="visuales.html" hidden><span class="frame"><video muted playsinline preload="none" poster="assets/posters/index-a52fc451fa.webp" data-src="assets/previews/index-cf63d40787.mp4"></video></span><span class="name">Cañada ↗</span></a><div class="step"><button aria-label="Pieza anterior">←</button><small>1 / 2</small><button aria-label="Pieza siguiente">→</button></div></div></section></div></main><footer><span>Daniel Guerrero</span><span>Córdoba, Argentina</span></footer><script>
+const filters=document.querySelectorAll('nav button');
+for(const btn of filters)btn.onclick=()=>{for(const b of filters)b.setAttribute('aria-pressed',b===btn);for(const s of document.querySelectorAll('section'))s.hidden=btn.textContent!=='Todos'&&!s.dataset.tags.split(' · ').includes(btn.textContent)};
+
+
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+const playback=document.querySelector('#motion');
+let paused=reduced.matches;
+const refresh=new EventTarget();
+function label(){playback.textContent=paused?'Reproducir videos':'Pausar videos'}
+label();
+playback.onclick=()=>{paused=!paused;label();refresh.dispatchEvent(new Event('change'))};
+reduced.addEventListener('change',()=>{paused=reduced.matches;label();refresh.dispatchEvent(new Event('change'))});
+for(const box of document.querySelectorAll('.viewer')){
+ const slides=Array.from(box.querySelectorAll('.slide'));
+ const buttons=box.querySelectorAll('.step button');
+ let index=0,visible=false,timer;
+ function move(delta){
+  slides[index].querySelector('video')?.pause();
+  slides[index].hidden=true;
+  index=(index+delta+slides.length)%slides.length;
+  slides[index].hidden=false;
+  box.querySelector('.step small').textContent=(index+1)+' / '+slides.length;
+  const v=slides[index].querySelector('video');
+  if(v) v.currentTime=0;
+  sync();
+ }
+ function sync(){
+  clearTimeout(timer);
+  const v=slides[index].querySelector('video');
+  if(!visible||document.hidden||paused){v?.pause();return}
+  if(v){
+    if(!v.hasAttribute("src")) v.src=v.dataset.src;
+    v.play().catch(()=>{});
+  }
+  else timer=setTimeout(()=>move(1),3000);
+ }
+ for(const v of box.querySelectorAll('video')) v.onended=()=>{if(slides.length>1)move(1)};
+ if(buttons.length)buttons[0].onclick=()=>move(-1);
+ if(buttons.length)buttons[1].onclick=()=>move(1);
+ new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;sync()}).observe(box);
+ document.addEventListener('visibilitychange',sync);
+ refresh.addEventListener('change',sync);
+}
+</script></html>

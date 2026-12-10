@@ -1,0 +1,289 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Visualización arquitectónica · Daniel Guerrero</title>
+<style>
+:root{color-scheme:dark;--bg:#151617;--ink:#e6e3da;--muted:#a3a49f;--line:#393a39}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px Arial,sans-serif}header,main,footer{max-width:1250px;width:88%;margin:auto}header,footer{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:27px 0;border-bottom:1px solid var(--line)}header strong,h1{font-family:'Arial Black',Arial,sans-serif;letter-spacing:-.045em;font-weight:900}header strong{display:inline-block;transform:scaleX(1.12);transform-origin:left;font-size:16px}header small,footer,button,.label,figcaption small{font:11px/1.5 'IBM Plex Mono',monospace;color:var(--muted)}header i{color:#c6cc89;font-style:normal}main{padding-block:clamp(48px,7vw,100px)}.heading{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:30px}.label{text-transform:uppercase;letter-spacing:.1em}h1{font-size:clamp(20px,2vw,28px);margin:8px 0 0;transform:scaleX(1.09);transform-origin:left}button{border:0;background:transparent;color:var(--ink);border-bottom:1px solid var(--line);cursor:pointer;padding:7px 0}button:hover,button:focus-visible{color:#dce6ac}.squares,.portraits{display:grid;gap:clamp(16px,2.7vw,40px)}.squares{grid-template-columns:repeat(3,minmax(0,1fr))}figure{margin:0;min-width:0}video{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain;background:#1b1c1c}figcaption{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:12px 0;font-size:13px}.series{display:grid;grid-template-columns:1fr 2fr;gap:30px;border-top:1px solid var(--line);padding-top:25px;margin-top:clamp(48px,9vw,130px)}h2{font-size:17px;margin:7px 0;font-weight:600}.portraits{grid-template-columns:repeat(2,minmax(0,1fr));max-width:590px}.portraits video{aspect-ratio:9/16}footer{border-top:1px solid var(--line);border-bottom:0}a{color:inherit;text-underline-offset:4px}@media(max-width:650px){header,main,footer{width:89%}.squares{grid-template-columns:1fr;gap:30px}.series{display:block}.portraits{margin-top:22px;gap:14px}header small{font-size:10px}.heading{align-items:center}.portraits figcaption{flex-wrap:wrap}main{padding-top:42px}}
+video{aspect-ratio:4/3}body{min-height:100svh;display:flex;flex-direction:column}header,main,footer{margin-inline:auto;margin-block:0}main{flex:1}footer{margin-top:auto}.project{margin-top:42px;border-top:1px solid var(--line);padding-top:15px}.project h2{margin:0 0 18px}.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:start}.gallery img{display:block;width:100%;height:auto}.gallery img[height="1800"]{max-height:560px;width:auto;max-width:100%;object-fit:contain}@media(max-width:650px){.gallery{grid-template-columns:1fr}}main [aria-haspopup="dialog"]{cursor:zoom-in}
+main [aria-haspopup="dialog"]:focus-visible{outline:2px solid #c6cc89;outline-offset:3px}
+body:has(#preview[open]){overflow:hidden}
+#preview{position:fixed;inset:0;margin:auto;width:96vw;height:94dvh;max-width:none;max-height:none;border:0;padding:0;background:transparent;color:var(--ink)}
+#preview::backdrop{background:rgba(12,13,14,.97)}
+.viewer-tools{height:48px;display:flex;align-items:center;justify-content:flex-end;gap:20px;padding-inline:8px;font:12px monospace}
+.viewer-tools span{margin-right:auto}
+#stage{position:absolute;inset:48px 48px;display:flex;overflow:auto}
+#stage img{display:block;flex:none;margin:auto;width:auto;height:auto;aspect-ratio:auto;max-width:100%;max-height:100%;object-fit:contain}
+#stage.original img{max-width:none;max-height:none}
+#preview .step{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:48px;border:0;font:32px/1 Arial}
+#preview .prev{left:0}#preview .next{right:0}
+@media(max-width:600px){#preview{width:100vw}.viewer-tools{gap:12px}#stage{inset:48px 8px 56px}#preview .step{top:auto;bottom:0;transform:none}#preview .prev{left:20%}#preview .next{right:20%}}
+header .portfolio-nav{display:flex;align-items:center;gap:clamp(12px,2vw,28px);margin-left:auto;font:11px/1.5 'IBM Plex Mono',monospace}header .portfolio-nav a{color:inherit;text-decoration:none;white-space:nowrap}header .portfolio-nav a:hover,header .portfolio-nav a:focus-visible{text-decoration:underline;text-underline-offset:4px}header .home-link{color:inherit;text-decoration:none}header .portfolio-nav{padding:0;margin-block:0}
+/* Copyright 2018 The Manrope Project Authors (https://github.com/googlefonts/manrope)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+Copyright © 2017 IBM Corp. with Reserved Font Name "Plex"
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+
+This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+ */
+@font-face{font-family:'Manrope';font-style:normal;font-weight:800;font-display:swap;src:url(assets/fonts/a8291b05b2.woff) format('woff')}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/6a3412f058.woff) format('woff')}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:700;font-display:swap;src:url(assets/fonts/e4d9444d12.woff) format('woff')}
+
+body,body .portfolio-nav,body button,footer,small,.label,.name,.intro p,.viewer-tools,.project-year{font-family:'IBM Plex Mono',monospace}
+body header strong,body .site-header__logo,body main :is(h1,h2,h3),body main .client-title{font-family:Manrope,sans-serif;font-weight:800;transform:none}
+</style><header id="inicio"><strong><a class="home-link" href="index.html">Daniel Guerrero<i>↗</i></a></strong><nav class="portfolio-nav" aria-label="Navegación principal"><a href="sobre-mi.html">Sobre mí</a><a href="contacto.html">Contacto</a></nav></header><main><div class="heading"><h1>Visualización arquitectónica</h1></div><section class="project"><h2>Dorms La Paisanita</h2><div class="gallery"><figure><img src="assets/images/archviz-0df520a993.webp" alt="Dorms La Paisanita · Vista nocturna" width="1800" height="1273" loading="lazy"></figure><figure><img src="assets/images/archviz-023dedfdbe.webp" alt="Dorms La Paisanita · Vista aérea" width="1800" height="1273" loading="lazy"></figure><figure><img src="assets/images/archviz-d30505d180.webp" alt="Dorms La Paisanita · Mirador y pasarela" width="1800" height="1273" loading="lazy"></figure><figure><img src="assets/images/archviz-a0019e7712.webp" alt="Dorms La Paisanita · Corte perspectivado" width="2000" height="1413" loading="lazy"></figure></div></section><section class="project"><h2>Casa Monse</h2><div class="gallery"><figure><img src="assets/images/archviz-d1a4e3b222.webp" alt="Casa Monse · Vista exterior" width="1800" height="1350" loading="lazy"></figure><figure><img src="assets/images/archviz-b4e7bc3cf0.webp" alt="Casa Monse · Vista lateral" width="1800" height="1350" loading="lazy"></figure><figure><img src="assets/images/archviz-0cc174df37.webp" alt="Casa Monse · Vista aérea" width="1800" height="1350" loading="lazy"></figure><figure><img src="assets/images/archviz-1769a7194f.webp" alt="Casa Monse · Escalera interior" width="1350" height="1800" loading="lazy"></figure></div></section><section class="project"><h2>Casa Noe</h2><div class="gallery"><figure><img src="assets/images/archviz-9542b9e7a3.webp" alt="Casa Noe · Vista frontal" width="1800" height="1350" loading="lazy"></figure><figure><img src="assets/images/archviz-3bfd3d80e0.webp" alt="Casa Noe · Vista oblicua" width="1800" height="1350" loading="lazy"></figure></div></section></main><footer><span>Daniel Guerrero · Córdoba, Argentina</span><a href="#inicio">Volver arriba ↑</a></footer>
+<dialog id="preview" aria-label="Vista de la pieza">
+  <div class="viewer-tools">
+    <span id="position" aria-live="polite"></span>
+    <button type="button" id="scale" aria-pressed="false">Tamaño original</button>
+    <button type="button" id="dismiss" autofocus>Cerrar ×</button>
+  </div>
+  <div id="stage"></div>
+  <button type="button" class="step prev" aria-label="Pieza anterior">‹</button>
+  <button type="button" class="step next" aria-label="Pieza siguiente">›</button>
+</dialog>
+<script type="module">
+const items = [...document.querySelectorAll('main img')];
+const dialog = document.querySelector('#preview');
+const stage = dialog.querySelector('#stage');
+const scale = dialog.querySelector('#scale');
+let index = 0;
+
+function setOriginal(original) {
+  stage.classList.toggle('original', original);
+  scale.setAttribute('aria-pressed', String(original));
+  scale.textContent = original ? 'Ajustar a la ventana' : 'Tamaño original';
+  if (original) {
+    stage.scrollLeft = (stage.scrollWidth - stage.clientWidth) / 2;
+    stage.scrollTop = (stage.scrollHeight - stage.clientHeight) / 2;
+  }
+}
+
+function show(next) {
+  index = (next + items.length) % items.length;
+  const source = items[index];
+  const media = source.cloneNode(false);
+  media.removeAttribute('aria-label');
+  media.removeAttribute('role');
+  media.removeAttribute('tabindex');
+  media.removeAttribute('aria-haspopup');
+  media.removeAttribute('title');
+  media.removeAttribute('loading');
+  stage.replaceChildren(media);
+  setOriginal(false);
+  dialog.querySelector('#position').textContent = (index + 1) + ' / ' + items.length;
+}
+
+items.forEach((item, i) => {
+  const name = item.alt || item.getAttribute('aria-label') || 'Pieza';
+  item.tabIndex = 0;
+  item.setAttribute('role', 'button');
+  item.setAttribute('aria-haspopup', 'dialog');
+  item.setAttribute('aria-label', 'Ampliar · ' + name);
+  item.title = 'Ampliar';
+  item.addEventListener('click', () => {
+    dialog.showModal();
+    show(i);
+  });
+  item.addEventListener('keydown', event => {
+    if (event.key === 'Enter' || event.key === ' ') {
+      event.preventDefault();
+      item.click();
+    }
+  });
+});
+dialog.querySelector('.prev').onclick = () => show(index - 1);
+dialog.querySelector('.next').onclick = () => show(index + 1);
+dialog.querySelector('#dismiss').onclick = () => dialog.close();
+scale.onclick = () => setOriginal(!stage.classList.contains('original'));
+dialog.addEventListener('keydown', event => {
+  if (!['ArrowLeft','ArrowRight'].includes(event.key)) return;
+  event.preventDefault();
+  show(index + (event.key === 'ArrowRight' ? 1 : -1));
+});
+dialog.addEventListener('click', event => {
+  if (event.target === dialog || event.target === stage) dialog.close();
+});
+dialog.addEventListener('close', () => {
+  stage.replaceChildren();
+});
+</script>
+</html>
