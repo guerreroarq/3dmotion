@@ -221,17 +221,20 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
 body,body .portfolio-nav,body button,footer,small,.label,.name,.intro p,.viewer-tools,.project-year{font-family:'IBM Plex Mono',monospace}
 body header strong,body .site-header__logo,body main :is(h1,h2,h3),body main .client-title{font-family:Manrope,sans-serif;font-weight:800;transform:none}
+
+header#inicio{display:flex;align-items:baseline;justify-content:space-between;width:min(90%,1240px);max-width:none;margin:0 auto;padding:24px 0;gap:12px;border:0;border-bottom:1px solid #414543;box-sizing:border-box}
+header#inicio .firma{font:800 20px/1.25 Manrope,sans-serif;letter-spacing:-.045em;color:inherit;text-decoration:none}
+header#inicio .portfolio-nav{display:flex;align-items:baseline;gap:clamp(12px,2vw,28px);padding:0;margin:0;font:11px/1.5 'IBM Plex Mono',monospace}
+header#inicio + .playback{width:min(90%,1240px);max-width:none;margin:0 auto;display:flex;justify-content:flex-end}
+header#inicio + .playback #motion{margin:0;padding:7px 0;border:0;border-bottom:1px solid #414543;font:11px/1.5 'IBM Plex Mono',monospace}
 </style>
 </head>
 
 <body>
-  <header class="site-header">
-    <a class="site-header__logo" href="index.html">Daniel Guerrero<i>↗</i></a>
-    <nav class="portfolio-nav" aria-label="Navegación principal">
+  <header id="inicio"><a class="firma" href="index.html">Daniel Guerrero</a><nav class="portfolio-nav" aria-label="Navegación principal">
       <a href="sobre-mi.html" aria-current="page">Sobre mí</a>
       <a href="contacto.html">Contacto</a>
-    </nav>
-  </header>
+    </nav></header>
 
   <main class="about" id="sobre-mi">
     <div class="about__inner">
@@ -241,28 +244,7 @@ body header strong,body .site-header__logo,body main :is(h1,h2,h3),body main .cl
         
 
         <!-- TEXTO EDITABLE -->
-        <div class="about__text">
-          <p>
-            Soy arquitecto y cuento con experiencia en el desarrollo de proyectos
-            de distintas escalas, desde obras de gran complejidad realizadas en
-            equipos multidisciplinarios hasta intervenciones residenciales
-            desarrolladas en colaboración con estudios de arquitectura.
-          </p>
-
-          <p>
-            Mi trabajo integra diseño, documentación técnica, resolución de
-            detalles, modelado 3D y visualización arquitectónica. Esta combinación
-            me permite participar en diferentes etapas del proceso, comprender
-            tanto la lógica general de un proyecto como su definición constructiva
-            y comunicar las propuestas con claridad.
-          </p>
-
-          <p>
-            Actualmente oriento mi práctica al trabajo independiente y a la
-            colaboración con estudios, arquitectos, profesionales y clientes que
-            necesiten apoyo proyectual, desarrollo técnico o producción visual.
-          </p>
-        </div>
+        <img src="assets/images/foto-perfil.jpg" alt="Daniel Guerrero" style="display:block;width:min(100%,220px);height:auto;margin-bottom:24px"><div class="about__text"><p>Soy arquitecto, generalista 3D y motion designer en Córdoba, Argentina. Tanto mi formación y mi práctica en arquitectura como los años que llevo trabajando en 3D y creando animaciones y visuales atraviesan mi manera de trabajar. Me interesan el diseño y la creación de mundos. Me gusta jugar con una idea y descubrir, mientras le doy forma, qué historia podría contar.</p><p>Trabajo tanto por encargo como en proyectos propios. Disfruto de la resolución técnica, ya sea para encontrar el movimiento de un personaje, construir una animación o ajustar una simulación. Según lo que pida cada pieza, combino herramientas de animación vectorial, 3D, composición digital e inteligencia artificial.</p><p>La variedad de mis trabajos nace de esa curiosidad por resolver problemas distintos. Suelo abordarlos de manera metódica, aplicando distintas soluciones con un criterio consistente a lo largo de cada proyecto.</p></div>
       </section>
     </div>
   </main>
